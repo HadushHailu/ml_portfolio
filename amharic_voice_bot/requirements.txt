@@ -1,0 +1,9 @@
+openai
+faster-whisper
+gtts
+sounddevice
+simpleaudio
+scipy
+torch
+numpy
+
